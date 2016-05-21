@@ -33,7 +33,7 @@ When you open biggie's folder, you will see something like this:
 > gulpfile.js
 > package.json
 
----
+
 
 That's a bit bulky, innit? Well don't worry, we'll take it step by step!
 
@@ -115,7 +115,7 @@ Well not in biggie. Not directly anyway.
 
 In biggie, `gulpfile.js` will `require` our `index.js` file in our [gulp folder](https://github.com/mbusson/SassyPug/tree/master/gulp) to give him the necessary instructions. 
 
-Our [index.js[(https://github.com/mbusson/SassyPug/blob/master/gulp/index.js) file will then start a `forEach` loop to read all the files in our [tasks folder](https://github.com/mbusson/SassyPug/tree/master/gulp/tasks).
+Our [index.js](https://github.com/mbusson/SassyPug/blob/master/gulp/index.js) file will then start a `forEach` loop to read all the files in our [tasks folder](https://github.com/mbusson/SassyPug/tree/master/gulp/tasks).
 
 It is **this** `tasks` folder that will contain our gulp instructions. Manipulate it at your own risk! ;)
 
