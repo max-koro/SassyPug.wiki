@@ -29,9 +29,8 @@ This tutorial will guide you through the use of Biggie & SassyPug. It is quite b
 Part 2 is broadly based on [bigwheel's documentation](https://github.com/bigwheel-framework/documentation). The third part is about the use of [biggie](https://github.com/baptistebriel/biggie). Fourth part dispenses handy information to make the best out of the framework. Most of these are really helpful if you're not used to frameworks and boilerplates.
 
 ##### Part 1:
-- [Getting started](quickstart.md) [SOON]
-  - [Initiating Biggie or SassyPug (first use)](quickstart.md) [SOON]
-  - [Understanding the framework's structure](quickstart.md) [SOON]
+- [Getting started](https://github.com/mbusson/SassyPug/wiki/Getting-started) (Installing and launching Biggie/SassyPug)
+- [Understanding the framework's structure](quickstart.md) [SOON]
 
 ##### Part 2:
 - [Managing content with Bigwheel](quickstart.md) [SOON]
