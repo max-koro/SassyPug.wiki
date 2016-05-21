@@ -56,7 +56,7 @@ If you are used to structured projects, you probably understood everything about
 
 
 So we have our `assets` folder, containing `js` and `scss` folders.
-This is where we will write all our Javascript and Sass code. It will then automatically be compiled and processed, and sent to two files in our `build` folder. More about the `build` folder in the next paragraph.
+This is where we will write all our Javascript and Sass code. It will then automatically be compiled and processed, and sent to the final files in our `build` folder. More about the `build` folder in the next paragraph.
 
 The `sections` part of `js` is only here to help us organize our javascript files. This is usually where we put our section-specific code.
 
