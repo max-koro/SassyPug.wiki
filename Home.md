@@ -1,3 +1,5 @@
+# Biggie & SassyPug Wiki
+
 Biggie is a Javascript application boilerplate based on [Bigwheel](https://github.com/bigwheel-framework), a minimalist framework from [Jam3](http://www.jam3.com/). The project is held and tailored by [Baptiste Briel](https://github.com/baptistebriel/) and can be found [here](https://github.com/baptistebriel/biggie).
 
 SassyPug is derived from [biggie](https://github.com/baptistebriel/biggie), and basically adds a few variations in features. The project is held by [Maxence Busson](https://github.com/mbusson) and can be found [here](https://github.com/mbusson/_SassyPug/).
