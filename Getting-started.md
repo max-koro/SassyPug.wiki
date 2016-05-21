@@ -2,9 +2,9 @@
 
 ## TL;DR
 
-`git clone https://github.com/baptistebriel/biggie.git folder-name` # Biggie
+`git clone https://github.com/baptistebriel/biggie.git folder-name` to install Biggie
 
-`git clone https://github.com/mbusson/SassyPug folder-name` # SassyPug
+`git clone https://github.com/mbusson/SassyPug folder-name` to install SassyPug
 
 `cd folder-name && npm i && gulp`
 
