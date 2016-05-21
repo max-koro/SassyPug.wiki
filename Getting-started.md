@@ -42,9 +42,9 @@ Then you will need to install NPM, which is rather straightforward.
 `npm i`
 
 
-Make sure you are in biggie's folder when you enter this last command.
+Make sure you are in biggie's folder when you enter this command.
 
-As you are still in the same folder, you should then install Gulp, which will read biggie's gulpfile.js and install all the needed Gulp Plugins accordingly.
+Still in biggie's folder, you should then install Gulp, which will read biggie's gulpfile.js and install all the needed Gulp Plugins accordingly.
 
 
 `npm i gulp`
