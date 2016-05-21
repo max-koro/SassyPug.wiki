@@ -33,13 +33,13 @@ When you open biggie's folder, you will see something like this:
 > gulpfile.js
 > package.json
 
-
+---
 
 That's a bit bulky, innit? Well don't worry, we'll take it step by step!
 
 If you are used to structured projects, you probably understood everything about it anyway, but for the sake of clarity let's go all over this structure again.
 
-
+---
 
 
 #### Assets
@@ -64,27 +64,27 @@ The `sections` part of `js` is only here to help us organize our javascript file
 
 **Scss folders**
 
-In `scss`, there are slightly more folders. (I like my code to be organized, OCD you know!)
+In `scss`, there are slightly more folders. (I like my code to be organized, OCD you know)
 
 > modules/
 
 Modules is the folder reserved to contain Sass code that doesn't output CSS.
 
-I.e. Functions, variables, mixins,...
+_i.e. Functions, variables, mixins,..._
 
 > partials/
 
 Partials is the core of your Sass. Here you can break up your code in order to organize it. Don't forget to add a reference to your new or renamed pages in main.scss!
 
-I.e. header.scss, footer.scss, content.scss, nav.scss, sidebar.scss,...
+_i.e. header.scss, footer.scss, content.scss, nav.scss, sidebar.scss,..._
 
 > vendor/
 
 Vendor is where you put all your third-party code. This directory is meant to be static, it is all the side components you use to enhance your coding experience.
 
-I.e. jQuery (not recommended, CDN links are usually better), jQueryUI,...
+_i.e. jQuery (not recommended, CDN links are usually better), jQueryUI,..._
 
-
+---
 
 
 #### Build
@@ -97,7 +97,7 @@ To make it short: **You won't use it.**
 
 `build` is where all your compiled sass and javascript it output. This is where your final `.js` and `.css` files are stored for distribution once your code is compiled by biggie.
 
-
+---
 
 
 #### Gulp
@@ -122,7 +122,7 @@ It is **this** `tasks` folder that will contain our gulp instructions. Manipulat
 
 `utils/` contains various utilities from biggie.
 
-
+---
 
 
 #### Node Modules
@@ -148,7 +148,7 @@ Example: removing Sass.
 
 (You will then again need to modify `gulp/tasks/` files accordingly.)
 
-
+---
 
 
 #### Pug (formerly Jade)
@@ -162,6 +162,7 @@ In this section, you will find your `.pug` files.
 
 You can use, modify and add files here. This folder is where you can operate all the coding you want. Your `.pug` files will then automatically be compiled and sent to `templates`. If you are using SassyPug, you should never need to use the `templates` folder.
 
+---
 
 
 #### Templates
@@ -173,7 +174,7 @@ You can use, modify and add files here. This folder is where you can operate all
 
 This folder is where you can use, modify and add `.html` files.
 
-
+---
 
 
 ## Miscellaneous
