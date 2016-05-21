@@ -8,13 +8,16 @@ When you open biggie's folder, you will see something like this:
 
 > > scss/
 > > > modules/
+> > >
 > > > partials/
+> > >
 > > > vendor/
 
 > build/
 
 > gulp/
 > > tasks/
+> >
 > > utils/
 
 > node_modules
