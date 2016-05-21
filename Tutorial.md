@@ -34,4 +34,4 @@ Part 2 is broadly based on [bigwheel's documentation](https://github.com/bigwhee
 
 If you don't want to go through the trouble of reading the entire tutorial, or if you want to refer only to a tiny part of Biggie's mechanics, feel free to use the Wiki on the right-hand-side of this page!
 
-We only recommend skipping the Tutorial if you are well-used to all those various frameworks and boilerplates, or have a very quick understanding (you genius, you! ;) ).
+We only recommend skipping the Tutorial if you are well-used to various frameworks and boilerplates, or have a very quick understanding (you genius, you! ;) ).
