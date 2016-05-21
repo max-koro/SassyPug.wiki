@@ -19,10 +19,12 @@ First-off, download the project from GitHub. Open your command prompt (I persona
 
 
 To install biggie:
+
 `git clone https://github.com/baptistebriel/biggie.git folder-name`
 
 
 To install SassyPug:
+
 `git clone https://github.com/mbusson/SassyPug folder-name`
 
 
