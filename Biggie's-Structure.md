@@ -35,7 +35,7 @@ When you open biggie's folder, you will see something like this:
 
 That's a bit bulky, innit? Well don't worry, we'll take it step by step!
 
-If you are used to structured projects, you probably uderstood everything about it anyway, but for the sake of clarity let's go all over this structure again.
+If you are used to structured projects, you probably understood everything about it anyway, but for the sake of clarity let's go all over this structure again.
 
 #### Assets
 
