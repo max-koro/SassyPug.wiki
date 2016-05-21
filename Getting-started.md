@@ -1,6 +1,6 @@
 # Getting Started
 
-> ## TL;DR
+> #### TL;DR
 > 
 > `git clone https://github.com/baptistebriel/biggie.git folder-name` to install Biggie
 > 
