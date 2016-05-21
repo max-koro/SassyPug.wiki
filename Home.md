@@ -22,7 +22,7 @@ Consider using Biggie instead of SassyPug if you have no use for these features,
 
 ## Tutorial
 
-### [>> Link to the Tutorial <<](https://github.com/mbusson/SassyPug/wiki/Tutorial)
+### [Link to the Tutorial](https://github.com/mbusson/SassyPug/wiki/Tutorial)
 
 ## Todo
 
