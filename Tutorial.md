@@ -1,5 +1,3 @@
-## Tutorial
-
 This tutorial will guide you through the use of Biggie & SassyPug. It is quite bulky but lays out the basics in order to get a good grasp on what's actually going on.
 
 Part 2 is broadly based on [bigwheel's documentation](https://github.com/bigwheel-framework/documentation). The third part is about the use of [biggie](https://github.com/baptistebriel/biggie). Fourth part dispenses handy information to make the best out of the framework. Most of these are really helpful if you're not used to frameworks and boilerplates.
