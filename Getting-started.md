@@ -67,6 +67,7 @@ Once you are in your project folder, run gulp with:
 That's it! Simple as!
 
 Your console should then prompt you all of it's actions and open the tab in your default browser.
+
 **/!\ If there is any error, this is when your console would prompt it. Sass compilation errors for instance. /!\**
 
 There you go, ready to work with Biggie / SassyPug!
