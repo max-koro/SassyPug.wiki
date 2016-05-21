@@ -1,4 +1,4 @@
-# [Home](https://github.com/mbusson/_SassyPug/wiki)
+# [Biggie & SassyPug Wiki](https://github.com/mbusson/_SassyPug/wiki)
 ---
 ## [Tutorial](https://github.com/mbusson/SassyPug/wiki/Tutorial)
 
