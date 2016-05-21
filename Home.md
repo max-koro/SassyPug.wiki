@@ -16,7 +16,7 @@ SassyPug is derived from [biggie](https://github.com/baptistebriel/biggie), and 
 - [x] Fancy utilities described in Part.3 of the Tutorial
 
 With SassyPug, you also get additional features:
-- [x] Pug preprocessing
+- [x] Pug (formerly Jade) preprocessing
 - [x] jQuery and GSAP native implementation
 - [x] Automatic Linting of Javascript files
 
