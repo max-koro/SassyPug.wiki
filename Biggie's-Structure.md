@@ -1,5 +1,3 @@
-# How is Biggie structured?
-
 When you open biggie's folder, you will see something like this:
 
 > assets/
