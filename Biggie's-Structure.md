@@ -42,9 +42,12 @@ If you are used to structured projects, you probably understood everything about
 > assets/
 > > js/
 > > > sections/
+
 > > scss/
 > > > modules/
+> > >
 > > > partials/
+> > >
 > > > vendor/
 
 So we have our `assets` folder, containing `js` and `scss`.
