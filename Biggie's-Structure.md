@@ -5,20 +5,27 @@ When you open biggie's folder, you will see something like this:
 > assets/
 > > js/
 > > > sections/
+
 > > scss/
 > > > modules/
 > > > partials/
 > > > vendor/
+
 > build/
+
 > gulp/
 > > tasks/
 > > utils/
+
 > node_modules
 > > /...
+
 > pug/
 > > section/
+
 > templates/
 > > section/
+
 > index.html
 > gulpfile.js
 > package.json
