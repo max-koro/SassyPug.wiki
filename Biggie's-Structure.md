@@ -60,11 +60,11 @@ If you are used to structured projects, you probably understood everything about
 So we have our `assets` folder, containing `js` and `scss`.
 This is where we will write all our Javascript and Sass code. It will then automatically be compiled and processed, and sent to two files in our `build` folder. More about the `build` folder in the next paragraph.
 
-The `sections` part of `js` is only here to help us organize our javascript files. This is usually where we put ou section-specific code.
+The `sections` part of `js` is only here to help us organize our javascript files. This is usually where we put our section-specific code.
+
+**Scss folders**
 
 In `scss`, there are slightly more folders. (I like my code to be organized, OCD you know!)
-
-
 
 > modules/
 
@@ -72,15 +72,11 @@ Modules is the folder reserved to contain Sass code that doesn't output CSS.
 
 I.e. Functions, variables, mixins,...
 
-
-
 > partials/
 
 Partials is the core of your Sass. Here you can break up your code in order to organize it. Don't forget to add a reference to your new or renamed pages in main.scss!
 
 I.e. header.scss, footer.scss, content.scss, nav.scss, sidebar.scss,...
-
-
 
 > vendor/
 
