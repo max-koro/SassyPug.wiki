@@ -33,9 +33,11 @@ When you open biggie's folder, you will see something like this:
 > gulpfile.js
 > package.json
 
+
 That's a bit bulky, innit? Well don't worry, we'll take it step by step!
 
 If you are used to structured projects, you probably understood everything about it anyway, but for the sake of clarity let's go all over this structure again.
+
 
 #### Assets
 
@@ -50,8 +52,9 @@ If you are used to structured projects, you probably understood everything about
 > > >
 > > > vendor/
 
+
 So we have our `assets` folder, containing `js` and `scss`.
-This is where we will write all our Javascript ans Sass code. It will then automatically be compiled and processed, and sent to two files in our `build` folder. More about the `build` folder in the next paragraph.
+This is where we will write all our Javascript and Sass code. It will then automatically be compiled and processed, and sent to two files in our `build` folder. More about the `build` folder in the next paragraph.
 
 The `sections` part of `js` is only here to help us organize our javascript files. This is usually where we put ou section-specific code.
 
