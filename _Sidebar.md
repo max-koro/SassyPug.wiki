@@ -1,6 +1,6 @@
 # [Home](https://github.com/mbusson/_SassyPug/wiki)
 ---
-## Tutorial
+## [Tutorial](https://github.com/mbusson/SassyPug/wiki/Tutorial)
 
 ###### Part. 1
   - [Getting Started](https://github.com/mbusson/_SassyPug/wiki/Getting-started)
