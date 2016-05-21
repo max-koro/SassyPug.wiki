@@ -10,9 +10,12 @@
 
 Your site will be at `http://localhost:3000` by default using [browser-sync](http://www.browsersync.io)
 
+
 ## First installation of Biggie & SassyPug
 
-Both frameworks are installed very simply. Firt-off, download the project from GitHub. Open your command prompt (I personally use Power Shell on Windows), navigate to your destination folder with `cd` commands _(e.g. on Windows, `cd Git/Project` if you want to download Biggie or SassyPug in your username/Git folder. You should then be in `C:\Users\YourName\Git\Project`)_ and enter the following command:
+Both frameworks are very easy to install. 
+
+First-off, download the project from GitHub. Open your command prompt (I personally use Power Shell on Windows), navigate to your destination folder with `cd` commands _(e.g. on Windows, `cd Git/Project` if you want to download Biggie or SassyPug in your username/Git folder. You should then be in `C:\Users\YourName\Git\Project`)_ and enter the following command:
 
 
 To install biggie:
