@@ -56,11 +56,7 @@ No errors? Good! If you get any error please Google it, we cannot cover these ex
 ## Every time you work on your project
 
 
-_Every time you work on your project_, you will need to launch gulp in order for your default browser to automatically open a tab on `http://localhost:3000` and perform all of Biggie / SassyPug's designed tasks. (Such as livereload or Sass / Gulp preprocessing). In order to do this, simply use the console to navigate to your projects folder. **In our example**, this would give:
-
-
-**On Windows**
-`cd Git/folder-name`
+_Every time you work on your project_, you will need to launch gulp in order for your default browser to automatically open a tab on `http://localhost:3000` and perform all of Biggie / SassyPug's designed tasks. (Such as livereload or Sass / Gulp preprocessing). In order to do this, simply use the console to navigate to your projects folder. 
 
 
 Once you are in your project folder, run gulp with:
