@@ -3,7 +3,7 @@
 ## TL;DR
 
 `git clone https://github.com/baptistebriel/biggie.git folder-name` # Biggie
-or
+
 `git clone https://github.com/mbusson/SassyPug folder-name` # SassyPug
 
 `cd folder-name && npm i && gulp`
