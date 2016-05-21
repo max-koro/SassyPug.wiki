@@ -30,7 +30,7 @@ Part 2 is broadly based on [bigwheel's documentation](https://github.com/bigwhee
 
 ##### Part 1:
 - [Getting started](https://github.com/mbusson/SassyPug/wiki/Getting-started) (Installing and launching Biggie/SassyPug)
-- [Understanding the framework's structure](quickstart.md) [SOON]
+- [Understanding the framework's structure](https://github.com/mbusson/SassyPug/wiki/Biggie's-Structure) (Biggie's organizational overview)
 
 ##### Part 2:
 - [Managing content with Bigwheel](quickstart.md) [SOON]
