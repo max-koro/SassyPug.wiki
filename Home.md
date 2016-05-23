@@ -6,7 +6,7 @@ SassyPug is derived from [biggie](https://github.com/baptistebriel/biggie), and 
 
 # Features
 
-- [x] Sass preprocessing
+- [x] LESS preprocessing
 - [x] Browserify, babelify and uglify Javascript files (automatically uses `build/app.js` for dev, `build/app.min.js` for prod)
 - [x] Optimize all assets (CSS, JS, fonts, and images) for production
 - [x] Livereload (refreshes the browser automatically whenever you save a file)
@@ -14,6 +14,7 @@ SassyPug is derived from [biggie](https://github.com/baptistebriel/biggie), and 
 - [x] Fancy utilities described in Part.3 of the Tutorial
 
 With SassyPug, you also get additional features:
+- [x] Sass preprocessing (instead of LESS)
 - [x] Pug (formerly Jade) preprocessing
 - [x] jQuery and GSAP native implementation
 - [x] Automatic Linting of Javascript files
