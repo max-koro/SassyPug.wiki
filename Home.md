@@ -12,11 +12,11 @@ SassyPug is derived from [biggie](https://github.com/baptistebriel/biggie), and 
 - [x] Livereload (refreshes the browser automatically whenever you save a file)
 - [x] Offer a stable and simple structure to manage and animate your contents
 - [x] Fancy utilities described in Part.3 of the Tutorial
+- [x] jQuery and GSAP native implementation
 
 With SassyPug, you also get additional features:
 - [x] Sass preprocessing (instead of LESS)
 - [x] Pug (formerly Jade) preprocessing
-- [x] jQuery and GSAP native implementation
 - [x] Linting of Javascript files (default: ES6, minimal semi-colon usage)
 
 Consider using Biggie instead of SassyPug if you have no use for these features, for the sake of a more lightweight project ;)
