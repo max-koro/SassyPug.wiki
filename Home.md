@@ -17,7 +17,7 @@ With SassyPug, you also get additional features:
 - [x] Sass preprocessing (instead of LESS)
 - [x] Pug (formerly Jade) preprocessing
 - [x] jQuery and GSAP native implementation
-- [x] Automatic Linting of Javascript files
+- [x] Linting of Javascript files (default: ES6, minimal semi-colon usage)
 
 Consider using Biggie instead of SassyPug if you have no use for these features, for the sake of a more lightweight project ;)
 
