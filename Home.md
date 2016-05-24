@@ -27,7 +27,6 @@ Consider using Biggie instead of SassyPug if you have no use for these features,
 
 ## Todo
 
-- [ ] Automatic Linting of Javascript files
 - [ ] Finishing documentation
 
 ### Examples
